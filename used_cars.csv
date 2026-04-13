@@ -1,0 +1,271 @@
+brand,model,year,mileage,engine_size,selling_price
+HONDA,ModelB,2017,23 kmpl,2.1,969176.0
+TOYOTA,ModelE,2015,20 kmpl,2.0,581148.0
+ Ford ,ModelB,2021,17 kmpl,1.3,457175.0
+Honda,ModelC,2015,23 kmpl,1.2,432627.0
+Kia,ModelB,2016,12 kmpl,2.2,594098.0
+Mahindra,ModelC,2017,17 kmpl,2.0,1066751.0
+Kia,ModelB,2017,19 kmpl,2.5,934004.0
+Tata,ModelB,2015,24 kmpl,1.4,944731.0
+Tata,ModelD,2017,16 kmpl,2.1,1133300.0
+Kia,ModelB,2022,13 kmpl,2.3,517753.0
+Mahindra,ModelE,2022,20 kmpl,1.8,1063328.0
+Nissan,ModelC,2016,16 kmpl,1.7,1104639.0
+Nissan,ModelA,2019,25 kmpl,1.9,1149550.0
+Nissan,ModelD,2015,13 kmpl,2.3,672451.0
+Maruti,ModelA,2022,25 kmpl,2.1,484628.0
+NISSAN,ModelE,2021,15 kmpl,2.1,1097581.0
+Tata,ModelA,2018,15 kmpl,1.0,967024.0
+ Honda ,ModelA,2015,25 kmpl,1.8,858993.0
+Hyundai,ModelE,2022,15 kmpl,2.2,451639.0
+Tata,ModelA,2016,12 kmpl,1.5,610735.0
+Nissan,ModelC,2022,15 kmpl,1.1,927057.0
+Nissan,ModelB,2017,18 kmpl,1.3,411483.0
+Toyota,ModelD,2019,18 kmpl,2.1,1044022.0
+HYUNDAI,ModelA,2015,23 kmpl,1.1,906926.0
+ NISSAN ,ModelE,2016,22 kmpl,1.6,947347.0
+ KIA ,ModelE,2020,16 kmpl,2.1,765011.0
+Ford,ModelA,2015,19 kmpl,1.8,913750.0
+FORD,ModelA,2018,17 kmpl,1.7,667212.0
+NISSAN,ModelC,2016,14 kmpl,2.3,512998.0
+Kia,ModelC,2022,16 kmpl,2.3,794151.0
+TOYOTA,ModelC,2017,23 kmpl,2.1,467308.0
+Hyundai,ModelE,2017,18 kmpl,1.5,1184794.0
+Toyota,ModelB,2016,17 kmpl,2.3,1000810.0
+Maruti,ModelB,2021,12 kmpl,2.4,781712.0
+Maruti,ModelA,2021,,1.7,832662.0
+Maruti,ModelD,2020,16 kmpl,2.5,1022642.0
+ Nissan ,ModelC,2017,21 kmpl,1.4,805673.0
+Tata,ModelA,2021,21 kmpl,1.1,895175.0
+Nissan,ModelB,2020,18 kmpl,2.0,679164.0
+Honda,ModelC,2021,17 kmpl,1.4,790869.0
+Mahindra,ModelE,2019,18 kmpl,1.0,800770.0
+Kia,ModelD,2018,20 kmpl,2.4,527934.0
+Ford,ModelC,2016,25 kmpl,1.4,1195742.0
+TOYOTA,ModelE,2016,19 kmpl,1.9,1080180.0
+Mahindra,ModelA,2016,24 kmpl,1.3,893118.0
+Nissan,ModelD,2017,24 kmpl,1.8,682711.0
+Renault,ModelE,2021,25 kmpl,1.7,847732.0
+Maruti,ModelE,2022,22 kmpl,1.7,595884.0
+ Tata ,ModelB,2018,18 kmpl,2.1,777398.0
+Renault,ModelD,2021,24 kmpl,2.0,1152784.0
+RENAULT,ModelD,2021,20 kmpl,1.8,581251.0
+ Ford ,ModelC,2021,23 kmpl,1.7,1002483.0
+Mahindra,ModelA,2021,14 kmpl,1.3,693254.0
+Tata,ModelC,2021,16 kmpl,1.7,404615.0
+ Tata ,ModelA,2015,15 kmpl,1.0,482352.0
+Honda,ModelC,2020,14 kmpl,2.4,1165573.0
+ FORD ,ModelC,2021,18 kmpl,1.3,1007711.0
+Ford,ModelA,2015,17 kmpl,2.0,1028998.0
+ Mahindra ,ModelC,2022,23 kmpl,1.3,1032054.0
+Nissan,ModelE,2019,17 kmpl,2.2,822700.0
+Renault,ModelC,2015,19 kmpl,1.3,1186587.0
+Ford,ModelC,2015,20 kmpl,1.1,862311.0
+Maruti,ModelD,2022,,1.4,605123.0
+Kia,ModelC,2021,23 kmpl,1.5,671517.0
+Honda,ModelE,2017,15 kmpl,1.7,1147135.0
+Ford,ModelC,2018,17 kmpl,1.0,
+Toyota,ModelB,2022,13 kmpl,1.9,811865.0
+Toyota,ModelA,2016,18 kmpl,1.9,509097.0
+ Kia ,ModelB,2016,20 kmpl,1.9,586650.0
+Mahindra,ModelE,2021,16 kmpl,1.1,454053.0
+Maruti,ModelA,2017,15 kmpl,,822387.0
+Renault,ModelC,2022,13 kmpl,2.4,1005420.0
+Maruti,ModelB,2019,25 kmpl,1.1,973948.0
+Kia,ModelD,2019,23 kmpl,1.4,809023.0
+Toyota,ModelE,2019,12 kmpl,2.4,953139.0
+Toyota,ModelC,2015,24 kmpl,1.7,641668.0
+Kia,ModelA,2022,17 kmpl,1.5,518637.0
+Renault,ModelE,2015,19 kmpl,1.4,1160075.0
+ Nissan ,ModelE,2022,18 kmpl,1.8,872707.0
+Toyota,ModelC,2022,23 kmpl,1.0,1188141.0
+ Hyundai ,ModelD,2016,15 kmpl,2.4,473172.0
+Hyundai,ModelE,2019,18 kmpl,2.5,928043.0
+Maruti,ModelB,2016,16 kmpl,2.3,1175981.0
+Toyota,ModelE,2022,25 kmpl,1.8,928727.0
+Mahindra,ModelB,2018,21 kmpl,2.3,683632.0
+Mahindra,ModelB,2022,12 kmpl,2.4,455239.0
+RENAULT,ModelA,2017,18 kmpl,2.5,1169488.0
+Tata,ModelA,2020,25 kmpl,1.8,1007246.0
+ Renault ,ModelA,2018,22 kmpl,1.4,444769.0
+Honda,ModelA,2022,14 kmpl,,1184816.0
+ Tata ,ModelE,2021,21 kmpl,1.3,989098.0
+Kia,ModelE,2017,15 kmpl,1.4,359853.0
+Renault,ModelB,2016,19 kmpl,2.5,794920.0
+ Renault ,ModelD,2022,13 kmpl,1.9,1083247.0
+Mahindra,ModelA,2022,25 kmpl,1.4,986553.0
+Maruti,ModelB,2016,22 kmpl,1.5,957727.0
+HYUNDAI,ModelD,2017,15 kmpl,1.8,906639.0
+Ford,ModelD,2019,23 kmpl,2.2,428957.0
+Maruti,ModelD,2020,13 kmpl,1.0,826877.0
+Ford,ModelC,2016,22 kmpl,1.0,938678.0
+ Kia ,ModelD,2019,22 kmpl,1.2,669149.0
+HONDA,ModelB,2021,19 kmpl,2.4,916432.0
+Hyundai,ModelD,2021,,1.6,597582.0
+Honda,ModelC,2015,18 kmpl,2.5,826805.0
+Maruti,ModelA,2015,24 kmpl,2.5,565173.0
+Nissan,ModelB,2020,24 kmpl,,501716.0
+ Nissan ,ModelA,2017,12 kmpl,2.2,366547.0
+TOYOTA,ModelA,2016,19 kmpl,1.5,823962.0
+KIA,ModelE,2019,19 kmpl,1.0,771126.0
+Honda,ModelA,2016,17 kmpl,1.1,1013829.0
+Tata,ModelC,2022,20 kmpl,1.1,1036516.0
+Nissan,ModelD,2018,18 kmpl,1.7,449704.0
+Tata,ModelB,2022,13 kmpl,1.1,1130758.0
+Hyundai,ModelE,2020,22 kmpl,1.5,1136730.0
+Toyota,ModelC,2016,21 kmpl,1.2,463475.0
+Nissan,ModelE,2018,24 kmpl,1.8,1001924.0
+NISSAN,ModelC,2015,14 kmpl,2.1,
+Hyundai,ModelB,2015,13 kmpl,1.3,707455.0
+Ford,ModelE,2016,12 kmpl,,435544.0
+Mahindra,ModelC,2018,24 kmpl,1.5,1061163.0
+Renault,ModelB,2021,21 kmpl,1.3,1154624.0
+ Ford ,ModelD,2021,14 kmpl,1.8,935864.0
+TATA,ModelA,2021,12 kmpl,1.1,800137.0
+Mahindra,ModelC,2017,24 kmpl,1.7,729430.0
+Honda,ModelE,2016,18 kmpl,2.1,1166964.0
+Nissan,ModelB,2020,17 kmpl,2.2,597745.0
+FORD,ModelA,2017,24 kmpl,1.7,957616.0
+Kia,ModelC,2020,14 kmpl,1.7,1185012.0
+ Toyota ,ModelD,2022,12 kmpl,2.2,444682.0
+Nissan,ModelA,2022,24 kmpl,1.3,875721.0
+Toyota,ModelC,2016,20 kmpl,1.1,810767.0
+KIA,ModelC,2021,18 kmpl,2.0,1011532.0
+Honda,ModelD,2019,16 kmpl,2.0,507677.0
+Kia,ModelC,2021,14 kmpl,2.4,744976.0
+Tata,ModelE,2016,22 kmpl,,673869.0
+Maruti,ModelB,2018,14 kmpl,1.4,882351.0
+NISSAN,ModelE,2017,21 kmpl,1.2,1158554.0
+ Hyundai ,ModelC,2018,19 kmpl,2.1,595369.0
+Ford,ModelB,2020,22 kmpl,2.5,645459.0
+Nissan,ModelB,2017,25 kmpl,2.0,931478.0
+Nissan,ModelB,2019,19 kmpl,1.2,582823.0
+Tata,ModelD,2020,15 kmpl,1.1,684165.0
+ Tata ,ModelC,2022,23 kmpl,2.1,
+HONDA,ModelB,2021,13 kmpl,1.4,600021.0
+ Kia ,ModelD,2015,22 kmpl,1.4,
+Tata,ModelA,2020,13 kmpl,1.8,882280.0
+ Mahindra ,ModelD,2020,16 kmpl,1.5,602838.0
+Honda,ModelC,2017,12 kmpl,1.5,1166990.0
+Renault,ModelA,2022,12 kmpl,1.1,393941.0
+Ford,ModelE,2022,,2.0,
+Tata,ModelD,2021,23 kmpl,2.4,545892.0
+Renault,ModelC,2016,23 kmpl,1.6,539222.0
+TATA,ModelC,2019,19 kmpl,1.6,718623.0
+Tata,ModelA,2016,22 kmpl,1.5,1062413.0
+TOYOTA,ModelD,2015,14 kmpl,2.2,751451.0
+Toyota,ModelC,2020,19 kmpl,1.9,767368.0
+ Ford ,ModelB,2022,20 kmpl,1.8,622933.0
+Maruti,ModelD,2018,13 kmpl,1.1,1098022.0
+Honda,ModelC,2020,23 kmpl,1.8,515156.0
+Hyundai,ModelA,2018,24 kmpl,,930933.0
+Renault,ModelE,2016,13 kmpl,2.5,901231.0
+ Mahindra ,ModelC,2016,19 kmpl,1.8,1168164.0
+KIA,ModelD,2015,25 kmpl,1.2,688334.0
+Maruti,ModelC,2016,16 kmpl,2.4,1005383.0
+NISSAN,ModelE,2017,14 kmpl,2.1,
+TOYOTA,ModelE,2019,22 kmpl,1.9,381757.0
+Nissan,ModelD,2018,24 kmpl,1.6,1072063.0
+Renault,ModelC,2017,17 kmpl,1.5,712147.0
+Hyundai,ModelA,2020,15 kmpl,1.4,451514.0
+Mahindra,ModelB,2020,21 kmpl,1.3,889728.0
+ Ford ,ModelD,2022,15 kmpl,1.5,868934.0
+ Renault ,ModelA,2021,14 kmpl,2.1,
+ Toyota ,ModelE,2019,13 kmpl,1.7,1003516.0
+ HONDA ,ModelC,2020,20 kmpl,2.1,883853.0
+ TOYOTA ,ModelC,2022,20 kmpl,1.9,693897.0
+TATA,ModelC,2020,20 kmpl,1.8,664353.0
+Toyota,ModelD,2019,24 kmpl,2.3,975905.0
+Kia,ModelE,2022,14 kmpl,2.1,748658.0
+MARUTI,ModelA,2018,12 kmpl,1.6,563795.0
+Kia,ModelA,2017,20 kmpl,1.5,901002.0
+Hyundai,ModelE,2020,22 kmpl,2.1,1076991.0
+RENAULT,ModelE,2019,15 kmpl,2.5,1089142.0
+Renault,ModelC,2019,13 kmpl,1.8,763697.0
+Hyundai,ModelA,2020,19 kmpl,2.1,914739.0
+ Nissan ,ModelE,2018,15 kmpl,2.4,594146.0
+Mahindra,ModelB,2015,20 kmpl,1.2,848807.0
+Maruti,ModelC,2015,24 kmpl,1.9,1108243.0
+ Toyota ,ModelB,2015,25 kmpl,1.7,653528.0
+Toyota,ModelC,2019,19 kmpl,1.8,490718.0
+Renault,ModelC,2017,23 kmpl,1.4,1122399.0
+Ford,ModelB,2021,25 kmpl,1.5,450018.0
+Hyundai,ModelA,2019,18 kmpl,2.1,666613.0
+KIA,ModelB,2015,22 kmpl,1.5,876930.0
+Ford,ModelC,2020,21 kmpl,2.4,827079.0
+Kia,ModelD,2018,24 kmpl,2.1,435847.0
+ Nissan ,ModelE,2016,12 kmpl,2.4,912728.0
+Tata,ModelB,2022,13 kmpl,1.7,488353.0
+Renault,ModelC,2015,18 kmpl,1.0,
+Tata,ModelA,2016,,1.6,1153028.0
+Mahindra,ModelD,2021,18 kmpl,2.4,489449.0
+TATA,ModelD,2017,23 kmpl,2.3,662856.0
+Nissan,ModelB,2018,19 kmpl,1.4,1110242.0
+Toyota,ModelA,2018,15 kmpl,1.9,1054667.0
+ Toyota ,ModelD,2018,20 kmpl,2.3,878373.0
+Maruti,ModelC,2020,15 kmpl,1.2,581780.0
+FORD,ModelB,2021,20 kmpl,2.5,1053953.0
+Nissan,ModelB,2019,18 kmpl,1.8,586290.0
+Hyundai,ModelE,2021,18 kmpl,1.2,563214.0
+Honda,ModelA,2018,12 kmpl,2.0,426319.0
+Kia,ModelD,2018,25 kmpl,1.5,572096.0
+Honda,ModelB,2018,18 kmpl,1.8,749152.0
+Tata,ModelD,2022,13 kmpl,2.1,685788.0
+ Tata ,ModelB,2017,12 kmpl,2.4,787862.0
+Maruti,ModelB,2022,20 kmpl,2.0,862356.0
+Renault,ModelC,2017,14 kmpl,1.7,918471.0
+Toyota,ModelA,2015,,1.2,421269.0
+Toyota,ModelA,2022,22 kmpl,1.0,
+Ford,ModelE,2021,24 kmpl,1.3,899857.0
+Maruti,ModelC,2019,24 kmpl,1.6,942447.0
+Maruti,ModelA,2015,13 kmpl,1.6,
+HYUNDAI,ModelC,2016,20 kmpl,1.3,1075916.0
+Renault,ModelC,2015,14 kmpl,1.5,965551.0
+Mahindra,ModelE,2018,21 kmpl,1.6,697843.0
+Hyundai,ModelA,2020,12 kmpl,1.3,984565.0
+Kia,ModelA,2019,24 kmpl,1.7,743663.0
+ Kia ,ModelE,2019,24 kmpl,1.1,748458.0
+Hyundai,ModelA,2016,12 kmpl,1.7,457197.0
+Hyundai,ModelE,2021,,1.5,977094.0
+MAHINDRA,ModelA,2018,21 kmpl,2.0,631981.0
+ RENAULT ,ModelC,2021,16 kmpl,1.1,608568.0
+ Renault ,ModelA,2017,,1.6,748343.0
+Tata,ModelE,2017,16 kmpl,2.4,679445.0
+Mahindra,ModelD,2018,17 kmpl,2.2,469420.0
+Maruti,ModelE,2015,23 kmpl,2.1,655482.0
+Honda,ModelD,2022,14 kmpl,1.4,1099979.0
+MAHINDRA,ModelD,2021,20 kmpl,2.4,
+Tata,ModelE,2016,13 kmpl,2.0,1028428.0
+Kia,ModelD,2020,24 kmpl,1.0,885482.0
+Nissan,ModelD,2020,18 kmpl,2.0,508067.0
+Toyota,ModelA,2016,25 kmpl,1.2,827450.0
+Nissan,ModelD,2022,17 kmpl,1.1,373682.0
+ Honda ,ModelB,2017,20 kmpl,1.8,593118.0
+HYUNDAI,ModelD,2015,23 kmpl,1.3,
+Maruti,ModelA,2016,24 kmpl,1.3,829776.0
+Renault,ModelE,2021,21 kmpl,1.2,830101.0
+Ford,ModelB,2020,13 kmpl,1.2,498225.0
+Mahindra,ModelD,2017,19 kmpl,2.0,531649.0
+ Renault ,ModelD,2015,25 kmpl,1.0,752594.0
+Nissan,ModelD,2021,23 kmpl,1.7,382359.0
+Maruti,ModelE,2019,14 kmpl,1.8,869373.0
+Honda,ModelE,2020,20 kmpl,1.1,922892.0
+MAHINDRA,ModelB,2019,25 kmpl,1.7,441208.0
+Honda,ModelE,2020,25 kmpl,1.9,495998.0
+Maruti,ModelE,2019,21 kmpl,1.5,653387.0
+Nissan,ModelA,2017,24 kmpl,2.4,1037757.0
+Hyundai,ModelB,2021,19 kmpl,1.9,743396.0
+Honda,ModelC,2022,19 kmpl,1.0,1118316.0
+Renault,ModelA,2021,15 kmpl,2.2,688548.0
+ Tata ,ModelD,2020,22 kmpl,1.1,
+ Hyundai ,ModelD,2018,23 kmpl,2.3,637330.0
+HONDA,ModelB,2017,23 kmpl,2.1,969176.0
+TOYOTA,ModelE,2015,20 kmpl,2.0,581148.0
+ Ford ,ModelB,2021,17 kmpl,1.3,457175.0
+Honda,ModelC,2015,23 kmpl,1.2,432627.0
+Kia,ModelB,2016,12 kmpl,2.2,594098.0
+Mahindra,ModelC,2017,17 kmpl,2.0,1066751.0
+Kia,ModelB,2017,19 kmpl,2.5,934004.0
+Tata,ModelB,2015,24 kmpl,1.4,944731.0
+Tata,ModelD,2017,16 kmpl,2.1,1133300.0
+Kia,ModelB,2022,13 kmpl,2.3,517753.0
